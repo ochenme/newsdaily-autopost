@@ -1,0 +1,65 @@
+{
+  "date": "2026-11-29",
+  "source_subject": "📊 每日簡報｜2026年11月29日（週日）",
+  "publish": true,
+  "cards": [
+    {
+      "kicker": "出口管制",
+      "headline": "輝達暫停東南亞出貨",
+      "body": "據WSJ報導，輝達要求Dell、Supermicro暫停對馬、新、泰、印尼出貨伺服器；Bloomberg另報受管制Blackwell晶片現身上海資料中心。",
+      "strategy": "賣壓來自合規而非需求，廣達（2382）留意營收遞延。\n黃仁勳12/1～3赴國會是下一個關鍵節點。",
+      "bg_query": "data center server room dark blue",
+      "bg_fallback": ["server racks", "computer chip dark"]
+    },
+    {
+      "kicker": "核能公投",
+      "headline": "核能公投過關",
+      "body": "第22案公投同意票504.4萬，僅比門檻多約4.3萬票；經濟部表示尊重，將依核安無虞、核廢有解、社會共識三原則審慎推動，但未提時程。",
+      "strategy": "核電維運、機電工程與高耗電晶圓廠長線受惠。\n台電或核安會若遲無時程，題材短期偏虛。",
+      "bg_query": "nuclear power plant night",
+      "bg_fallback": ["power plant", "electricity tower night"]
+    },
+    {
+      "kicker": "九合一選舉",
+      "headline": "藍11綠10",
+      "body": "國民黨守住北北桃、民進黨拿下台中，綠營總得票率48.04%高於藍營46.86%；雲林、花蓮差距僅數百票將驗票，中選會12/4正式公告。",
+      "strategy": "選舉不確定性消除，資金面回歸外資動向。\n台指期淨空單能否降至10萬口以下是本週驗證點。",
+      "bg_query": "taipei city night skyline",
+      "bg_fallback": ["city night", "voting ballot"]
+    },
+    {
+      "kicker": "伊朗戰事外溢",
+      "headline": "OPEC+今開會",
+      "body": "科威特遇無人機攻擊致2名義大利技師身亡，沙國紅海煉油廠遇襲；Brent週五結算95.44美元，OPEC+ 11/29開會，市場預期凍產至明年首季。",
+      "strategy": "若凍產則油價下檔有撐，上游油氣與油輪相對受惠。\nBrent站上100美元且10年債破5%，科技股恐回吐。",
+      "bg_query": "oil tanker night sea",
+      "bg_fallback": ["oil refinery night", "oil field"]
+    },
+    {
+      "kicker": "景氣過熱",
+      "headline": "GDP上修13.28%",
+      "body": "主計總處上修今年GDP成長至13.28%，估明年出口破1兆美元，10月景氣連11紅創紀錄；但外資連10賣296.28億元，基本面與資金面明顯背離。",
+      "strategy": "基本面極熱而資金撤出，台股本週偏高檔震盪。\n11月出口年增率若跌破20%，破兆預估恐下修。",
+      "bg_query": "container port night lights",
+      "bg_fallback": ["shipping port", "cargo ship night"]
+    },
+    {
+      "kicker": "先進封裝擴產",
+      "headline": "矽品接手華亞廠",
+      "body": "友達華亞廠197億元交易改由矽品接手、廣達退出，據鉅亨報導友達估處分利益約104億元；先進封裝產能吃緊，現成廠房成為搶手資源。",
+      "strategy": "封裝設備與無塵室機電受惠，主軸為日月光投控（3711）。\n留意該廠用途與設備投資金額的正式公告。",
+      "bg_query": "semiconductor factory cleanroom dark",
+      "bg_fallback": ["factory night", "microchip"]
+    },
+    {
+      "kicker": "製程競賽",
+      "headline": "A14進入導入期",
+      "body": "台積電A14製程0.9版PDK就緒、三大EDA完成認證，2027下半年風險試產、2028下半年量產；較N2P同功耗速度快14%、邏輯密度高23%。",
+      "strategy": "IP與設計服務先受惠，如創意（3443）、世芯-KY（3661）。\n量產營收要到2028年，短線仍屬題材面。",
+      "bg_query": "silicon wafer dark macro",
+      "bg_fallback": ["computer chip dark", "circuit board"]
+    }
+  ],
+  "threads_text": "「選舉落幕、核能過關，但真正壓著台股的是輝達和油價」\n\n3 分鐘看完今天的世界大事和科技新知\n\n新聞延伸個股觀察與我的分析，在第一則留言👇\n\n核能公投過了，你覺得核三真的會重新運轉嗎？\n#知日報 #台股 #國際新聞",
+  "caption": "🎯 今天盯這幾檔台股（個人觀察，不是買賣建議）\n\n• 日月光投控（3711）\n矽品接手友達華亞廠，197億元的交易重新拍板。封裝產能缺成這樣，我覺得買現成廠房很合理，但真正的數字要等它公告設備投資。\n⏱ 兩週（11/30～12/11），看公告的廠房用途和投資金額\n\n• 創意（3443）\n台積電A14的PDK就緒了，最先忙起來的是設計服務。不過量產是2028年的事，我只把它當題材看，不追高。\n⏱ 一週左右（11/30～12/4），看有沒有客戶tape-out的消息\n\n• 廣達（2382）\n輝達據報暫停對東南亞四國出貨，上海又抓到Blackwell。我看這比較像合規問題、不是需求問題，但出貨會不會遞延還不知道，先觀望。\n⏱ 一週（11/30～12/4），黃仁勳12/1～3跑國會，聽完說法再決定\n\n• 中興電（1513）\n核能公投過了，但只比門檻多4.3萬票。重電這條是我自己推的，經濟部連時程都沒給，現在進場太早。\n⏱ 放兩週看（到12/11），台電或核安會拿出核三時程，這條線才成立\n\n⚠️ 以上是我看新聞的個人筆記，不構成投資建議。\n#知日報 #台股 #核能公投 #出口管制"
+}
