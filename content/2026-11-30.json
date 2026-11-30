@@ -1,0 +1,86 @@
+{
+  "date": "2026-11-30",
+  "source_subject": "📊 每日簡報｜2026年11月30日（週一）",
+  "publish": true,
+  "cards": [
+    {
+      "kicker": "核能公投",
+      "headline": "核能公投高票過關",
+      "body": "「廢除非核家園」公投同意742.9萬票、得票率61.99%，遠超500萬門檻；縣市長藍11、綠10、無黨1。行政院表示尊重，但未給核三重啟時程。",
+      "strategy": "選舉不確定性消除，本週先看外資能否結束連10賣。\n核三重啟需見送核安會計畫，重電如華城（1519）列觀察。",
+      "bg_query": "nuclear power plant night",
+      "bg_fallback": [
+        "power plant",
+        "electricity tower night"
+      ]
+    },
+    {
+      "kicker": "AI晶片管制",
+      "headline": "東協出貨踩煞車",
+      "body": "據WSJ，輝達要求夥伴暫停對馬、新、泰、印尼出貨伺服器；彭博報導中企以GB300機櫃抵押貸款，技嘉澄清該批產品合法售往馬來西亞。",
+      "strategy": "台廠AI伺服器本週風險在合規而非需求，技嘉（2376）首當其衝。\n黃仁勳12/1～3赴國會，是合規折價能否收斂的節點。",
+      "bg_query": "data center server room dark",
+      "bg_fallback": [
+        "server racks",
+        "computer chip dark"
+      ]
+    },
+    {
+      "kicker": "美國銀行倒閉",
+      "headline": "區域銀行現破口",
+      "body": "美國聯合富達銀行（資產約59億美元）11/27遭關閉，FDIC估存款保險基金損失18.3億美元、損失率約31%，為兩年多來最大銀行倒閉。",
+      "strategy": "高利率副作用已擴及銀行體系，金融股宜保守看待。\n若再有第二家倒閉，Fed升息路徑可能被迫修正。",
+      "bg_query": "bank building night city",
+      "bg_fallback": [
+        "wall street night",
+        "bank"
+      ]
+    },
+    {
+      "kicker": "Fed升息",
+      "headline": "12月升息成定局",
+      "body": "Kitco報導市場高度預期12/8～9 FOMC升息1碼；10月核心PCE年增3.3%、Q3 GDP修正為年化4.3%，美10年債殖利率逼近5%關卡。",
+      "strategy": "升1碼已反映，關鍵在點陣圖是否暗示明年續升。\n10年債若收破5%，高本益比科技股反彈恐回吐。",
+      "bg_query": "federal reserve building dusk",
+      "bg_fallback": [
+        "stock market screen dark",
+        "finance chart"
+      ]
+    },
+    {
+      "kicker": "中東情勢",
+      "headline": "紅海航道再承壓",
+      "body": "沙烏地聯軍警告胡塞控制的紅海港口、呼籲平民撤離，巴基斯坦證實派兵進駐沙國；OPEC+維持產量目標不變，Brent 11/27結算95.44美元。",
+      "strategy": "供給端缺乏降溫因子，油價下檔有撐、通膨壓力延續。\n航運運價偏多看待，航空與進出口商成本承壓。",
+      "bg_query": "oil tanker night sea",
+      "bg_fallback": [
+        "cargo ship sea",
+        "oil refinery night"
+      ]
+    },
+    {
+      "kicker": "先進製程",
+      "headline": "台積A14生態就緒",
+      "body": "台積電A14的0.9版PDK獲Synopsys、Cadence、西門子EDA認證，預計2027下半年風險試產、2028下半年量產，邏輯密度提升23%。",
+      "strategy": "A14客戶參與度已超越N2，IP與設計服務接案能見度提升。\n創意（3443）、世芯-KY（3661）可列入中長線觀察。",
+      "bg_query": "semiconductor wafer dark",
+      "bg_fallback": [
+        "microchip macro",
+        "chip factory"
+      ]
+    },
+    {
+      "kicker": "PCB材料",
+      "headline": "上游材料缺到2028",
+      "body": "據鉅亨網，AI伺服器推升高階PCB用量，玻璃布、銅箔、鑽針供應緊張，吃緊恐延續到2028年；下游CCL與PCB廠面臨成本轉嫁壓力。",
+      "strategy": "上游議價力較強，金居（8358）、富喬（1815）可觀察。\n留意11月營收與報價，若交期縮短代表缺貨被誇大。",
+      "bg_query": "circuit board macro dark",
+      "bg_fallback": [
+        "electronics manufacturing",
+        "copper foil"
+      ]
+    }
+  ],
+  "threads_text": "「選後回歸基本面：AI管得更嚴、利率壓得更緊」\n\n3 分鐘看完今天的世界大事和科技新知\n\n新聞延伸個股觀察與我的分析，在第一則留言👇\n\n選完了，你覺得外資這週會回來嗎？\n#知日報 #台股 #國際新聞",
+  "caption": "🎯 今天盯這幾檔台股（個人觀察，不是買賣建議）\n\n• 金居（8358）\nAI伺服器把高階PCB用量拉上去，銅箔、玻璃布都在缺，有報導說會缺到2028。我覺得上游比下游有議價力，但「缺到2028」這種話要用數字驗證。\n⏱ 一週左右（12/1～12/10），看11月營收和報價有沒有繼續漲\n\n• 台積電（2330）\nA14的PDK已經過三大EDA認證，客戶參與度還超過N2。我比較在意的是12/4川普據報出席亞利桑那典禮，能不能換到關稅寬待。\n⏱ 一週左右（12/1～12/8），看典禮後的說法和外資買賣超\n\n• 技嘉（2376）\nGB300機櫃流到中國被當抵押品，技嘉說是合法賣到馬來西亞。說法合理，但我覺得市場這週會先打合規折價，不急著接。\n⏱ 短線，12/1～12/3 黃仁勳國會行程期間，看有沒有被點名\n\n• 華城（1519）\n核能公投同意票742.9萬，比門檻多快240萬，政府要拖也難。不過行政院還沒給時程，我先當題材看。\n⏱ 放一個月看（到12月底），經濟部或台電有沒有把核三計畫送核安會\n\n⚠️ 以上是我看新聞的個人筆記，不構成投資建議。\n#知日報 #台股 #AI供應鏈 #核能公投"
+}
