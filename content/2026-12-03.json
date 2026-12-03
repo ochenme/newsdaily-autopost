@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-03",
+  "source_subject": "📊 每日簡報｜2026年12月3日（週四）",
+  "publish": true,
+  "cards": [
+    {
+      "kicker": "Fed升息",
+      "headline": "升息幾成定局",
+      "body": "CME FedWatch顯示12/9升息1碼機率95.9%；核心PCE年增率由7月3.0%升至10月3.3%，美10年債盤中約5.07%，連兩日站上5%。",
+      "strategy": "供給衝擊型升息最壓高估值科技股，電子部位宜降槓桿。\n12/9點陣圖若暗示2027年續升，資金撤出恐成趨勢。",
+      "bg_query": "federal reserve building night",
+      "bg_fallback": [
+        "stock market screen",
+        "wall street night"
+      ]
+    },
+    {
+      "kicker": "出口管制",
+      "headline": "台廠首遭具體點名",
+      "body": "紐時指近400台輝達伺服器流向黃樂相關中企，其中28台搭載Blackwell，製造商含技嘉與美超微；技嘉已展開調查，黃仁勳12/3出席參院聽證。",
+      "strategy": "衝擊在合規成本而非單筆金額，技嘉（2376）短線承壓。\n聽證若出現晶片位置驗證立法，ODM毛利需重估。",
+      "bg_query": "server rack dark red light",
+      "bg_fallback": [
+        "server room",
+        "microchip"
+      ]
+    },
+    {
+      "kicker": "荷莫茲危機",
+      "headline": "伊朗升級攻擊護航船",
+      "body": "AP報導伊朗加強攻擊在美方護航下通過荷莫茲海峽的船隻與船員，延續12/1船舶遇襲；WTI盤中86.91美元，黃金期貨盤中漲1.46%。",
+      "strategy": "能源進口國成本承壓，航空、煉油下游宜保守看待。\n油價回落前，能源與避險資產相對抗跌。",
+      "bg_query": "oil tanker night sea",
+      "bg_fallback": [
+        "oil tanker",
+        "ocean night"
+      ]
+    },
+    {
+      "kicker": "台股籌碼",
+      "headline": "台股漲千點翻黑",
+      "body": "加權指數12/2盤中最高42,655點，終場收41,252點、跌288點；外資賣超2.67億元終止連2買，投信續買49.01億元。",
+      "strategy": "單日高低差近1,800點，高檔追價意願退潮，宜分批布局。\n外資連買3日、期貨淨空單降至10萬口下才算翻多。",
+      "bg_query": "taipei city night skyline",
+      "bg_fallback": [
+        "stock market screen",
+        "city night"
+      ]
+    },
+    {
+      "kicker": "中國出口管制",
+      "headline": "中國管制機器人出口",
+      "body": "中國第63號公告12/29生效，四足機器人與扭矩逾200N·m關節出口須許可；中國四足機器人全球市占約7～9成，台廠被點名可望轉單。",
+      "strategy": "上銀（2049）、東元（1504）具轉單題材，惟無訂單金額。\n1月營收若未見非中國客戶新單，宜視為短線炒作。",
+      "bg_query": "industrial robot arm factory dark",
+      "bg_fallback": [
+        "robot",
+        "factory automation"
+      ]
+    },
+    {
+      "kicker": "記憶體",
+      "headline": "記憶體漲價續航",
+      "body": "集邦指第三季前五大NAND品牌營收季增25.2%，全產品漲價、鎧俠重回第三；本季DRAM合約價看漲，南亞科、華邦、力積電市占提升。",
+      "strategy": "報價上行延續，南亞科（2408）、華邦電（2344）可續觀察。\nDRAM現貨價若早於合約價回落，即循環見頂訊號。",
+      "bg_query": "memory chip semiconductor dark",
+      "bg_fallback": [
+        "microchip",
+        "technology dark"
+      ]
+    },
+    {
+      "kicker": "太空運算",
+      "headline": "輝達算力上太空",
+      "body": "輝達發表太空運算平台Kyber Galaxy，配備72顆Rubin GPU與32顆Vera CPU、重約0.5噸，預計2027年搭SpaceX火箭進入軌道。",
+      "strategy": "昇達科（3491）、華通（2313）具衛星題材，惟尚無確認訂單。\n核心邏輯是地面電力不足，電力瓶頸主線仍成立。",
+      "bg_query": "satellite orbit earth night",
+      "bg_fallback": [
+        "rocket launch night",
+        "space"
+      ]
+    },
+    {
+      "kicker": "綠電市場化",
+      "headline": "離岸風電達5GW",
+      "body": "台灣離岸風電累計裝置達5GW、全球第五；海龍2A退出躉購改簽企業購電合約，經濟部規劃2027年第四次區塊選商釋出8GW。",
+      "strategy": "綠電走向市場定價，RE100壓力下科技廠用電成本將墊高。\n第四次選商規則公告前，留意更多風場轉CPPA。",
+      "bg_query": "offshore wind turbines sunset",
+      "bg_fallback": [
+        "wind turbine",
+        "ocean dusk"
+      ]
+    }
+  ],
+  "threads_text": "「油價推升息、美債站上5%、台廠捲進晶片管制」\n\n3 分鐘看完今天的世界大事和科技新知\n\n新聞延伸個股觀察與我的分析，在第一則留言👇\n\n升息幾乎確定了，你會先避開AI股嗎？\n#知日報 #台股 #升息",
+  "caption": "🎯 今天盯這幾檔台股（個人觀察，不是買賣建議）\n\n• 南亞科（2408）\nNAND前五大第三季營收季增25.2%，集邦也看本季DRAM合約價往上。我覺得記憶體是今天少數順風的，但漲一段了，現貨價先轉弱就要小心。\n⏱ 一週左右（12/3～12/10），看11月營收跟DRAM現貨價\n\n• 台積電（2330）\nFed 12/9升息機率95.9%、10年債站上5%，高估值科技股都在被重新算。我覺得台積電本身沒壞，但外資12/2又轉賣，我會等籌碼。\n⏱ 一週左右（12/4～12/10），看12/4川普有沒有講關稅、外資能不能連買3天\n\n• 技嘉（2376）\n紐時點名它做的伺服器流到黃樂相關的中國公司，公司說在調查。金額不大，我比較怕之後查核變嚴、出貨變慢。\n⏱ 短線，12/3～12/5，看黃仁勳參院聽證有沒有扯到新立法\n\n• 東元（1504）\n中國12/29起管四足機器人跟關節出口，報導點名台廠接轉單。但沒看到訂單金額，我先當題材看。\n⏱ 放兩個月（到2027/2/10），看1月營收有沒有非中國客戶新單\n\n⚠️ 以上是我看新聞的個人筆記，不構成投資建議。\n#知日報 #台股 #升息 #出口管制"
+}
