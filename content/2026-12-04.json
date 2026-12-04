@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-04",
+  "source_subject": "📊 每日簡報｜2026年12月4日（週五）",
+  "publish": true,
+  "cards": [
+    {
+      "kicker": "後量子加密",
+      "headline": "比特幣跌至兩年低點",
+      "body": "NSA警告AI進展恐暴露現行密碼學弱點，比特幣盤中跌破5.1萬美元、創兩年低點；Strategy約跌15%，CrowdStrike等資安股早盤漲逾12%。",
+      "strategy": "資金自加密資產轉向資安與PQC晶片，屬跨年題材。\n比特幣收不回6萬美元，代表風險正被結構性重估。",
+      "bg_query": "bitcoin dark digital lock",
+      "bg_fallback": ["cyber security", "digital code dark"]
+    },
+    {
+      "kicker": "晶片走私",
+      "headline": "黃仁勳承認晶片走私",
+      "body": "黃仁勳在參院銀行委員會聽證承認，含輝達晶片的電腦遭走私進中國；市場解讀出口管制恐再收緊，輝達盤中跌1.41%，AMD盤中漲約6%。",
+      "strategy": "合規成本外溢，AI伺服器組裝鏈短線宜保守看待。\n留意參院晶片出口法案表決與BIS對轉運點新規。",
+      "bg_query": "senate hearing room dark",
+      "bg_fallback": ["microchip", "server room"]
+    },
+    {
+      "kicker": "Fed升息",
+      "headline": "非農成升息前關卡",
+      "body": "美10年債殖利率約5.08%，連三天站上5%；CME FedWatch顯示12/9升息1碼機率約96%，Challenger統計11月裁員逾7.5萬人、年增6%。",
+      "strategy": "非農轉弱而殖利率不降，代表財政供給才是主因。\n成長股估值續受壓，價值型與防禦部位相對抗跌。",
+      "bg_query": "federal reserve building night",
+      "bg_fallback": ["wall street night", "stock market screen"]
+    },
+    {
+      "kicker": "台股籌碼",
+      "headline": "台股量縮站回四萬二",
+      "body": "加權指數12/3收42,043點、漲1.92%，成交7,604億元量縮逾23%；外資買超363.2億元，但台指期淨空單仍有106,688口。",
+      "strategy": "量縮反彈且族群分化，電源、PCB材料較組裝廠強勢。\n淨空單降至10萬口下、量回8,000億以上才算轉強。",
+      "bg_query": "taipei city night skyline",
+      "bg_fallback": ["stock market screen", "city night"]
+    },
+    {
+      "kicker": "先進封裝",
+      "headline": "矽中介層成新戰場",
+      "body": "台積電與格芯簽5年20億美元矽中介層委外合約，中介層毛利率約40%；全球市場預估由2026年32億美元成長至2034年155億美元。",
+      "strategy": "世界先進（5347）、聯電（2303）受惠，惟占營收有限。\n新產能2027年後才開出，短線股價恐先行過熱。",
+      "bg_query": "semiconductor wafer dark blue",
+      "bg_fallback": ["microchip", "technology dark"]
+    },
+    {
+      "kicker": "科學園區",
+      "headline": "龍科三期擴建核定",
+      "body": "行政院核定龍潭科學園區三期約104.65公頃，主要供台積電先進製程使用；官方估全部完成後年營業額最高5,500億元、新增約4,500個工作機會。",
+      "strategy": "無塵室、機電統包與廠務設備長線受惠，營收約2028年後。\n環評與北部供電是關卡，核三併網重要性升高。",
+      "bg_query": "semiconductor factory night",
+      "bg_fallback": ["industrial park night", "factory"]
+    },
+    {
+      "kicker": "記憶體",
+      "headline": "南亞科營收再創高",
+      "body": "南亞科11月合併營收473.28億元，年增約365%續創新高，但月增僅1.8%；同期SanDisk因NAND降價疑慮，單月股價跌35%。",
+      "strategy": "DRAM仍在漲價循環，南亞科（2408）、華邦電（2344）可續觀察。\n若月增連兩個月轉負，即循環接近頂部訊號。",
+      "bg_query": "memory chip semiconductor dark",
+      "bg_fallback": ["microchip", "technology dark"]
+    },
+    {
+      "kicker": "AI落地",
+      "headline": "Claude進駐企業機房",
+      "body": "AWS於re:Invent宣布企業可透過AI Factories在自有資料中心執行Claude，硬體可選Trainium或NVIDIA GPU；金融、政府等受管制客戶門檻隨之打開。",
+      "strategy": "機房電力與散熱需求延伸，台達電（2308）具受惠邏輯。\n首批金融或政府客戶公開，才能驗證落地速度。",
+      "bg_query": "data center server lights dark",
+      "bg_fallback": ["server room", "technology dark"]
+    }
+  ],
+  "threads_text": "「安全變成新的定價標準：加密、晶片、資安一起動」\n\n3 分鐘看完今天的世界大事和科技新知\n\n新聞延伸個股觀察與我的分析，在第一則留言👇\n\n比特幣跌到兩年低點，你會趁機撿還是先觀望？\n#知日報 #台股 #資安",
+  "caption": "🎯 今天盯這幾檔台股（個人觀察，不是買賣建議）\n\n• 台達電（2308）\n12/3台股量縮大漲，帶頭的是電源族群。AWS又讓Claude直接進客戶機房，機房的電跟散熱都要有人做。我覺得這是今天最順的一條線，但量縮的漲我不追高。\n⏱ 一週左右（12/7～12/11），看成交量能不能回到8,000億以上\n\n• 南亞科（2408）\n11月營收473億、年增365%，數字很漂亮。可是月增只剩1.8%，我會開始盯減速。\n⏱ 放一個多月（到2027/1/10），看12月營收月增有沒有轉負\n\n• 世界先進（5347）\n台積電把矽中介層委外給格芯，毛利率約40%，它被點名最受惠。不過新產能2027年後才開，最多占營收一成出頭，我覺得容易漲過頭。\n⏱ 短線，12/7～12/9，看題材熱度撐不撐得住\n\n• 廣達（2382）\n黃仁勳在參院承認晶片被走私，管制可能再收緊。前三季只有廣達自由現金流為正，組裝廠裡我覺得它最扛得住，但出貨受不受影響還沒看到。\n⏱ 一週（到12/11），看11月營收月增\n\n⚠️ 以上是我看新聞的個人筆記，不構成投資建議。\n#知日報 #台股 #資安 #AI伺服器"
+}
