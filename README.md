@@ -30,3 +30,23 @@
 - 失敗時 GitHub 會寄信通知。
 
 背景照片來自 [Pexels](https://www.pexels.com)，來源記錄於 `output/<date>/credits.json`。
+
+---
+
+## English
+
+**newsdaily-autopost** turns a daily news brief into a 5–8 card (4:5) carousel and publishes it to Instagram and Threads, fully automated.
+
+**Pipeline**
+1. **Claude scheduled task (10:45 Taipei)** reads the latest daily brief from Gmail, writes `content/<date>.json` following `SPEC.md`, and pushes it.
+2. **GitHub Actions `build-and-post`** (triggered by the push) fetches background photos from Pexels, renders cards with a fixed template (`src/render.py`) into `output/<date>/`, and, when publishing is enabled, posts the IG and Threads carousels at 11:30. Posting is idempotent (`output/<date>/posted.json`).
+3. **`refresh-tokens`** renews the IG / Threads long-lived tokens every Monday and writes them back to repository Secrets.
+4. **`check-setup`** validates all Secrets without posting.
+
+Set `"auto_post"` in `config.json` to `true` to publish automatically; with `false`, cards and captions are still generated and emailed for manual posting.
+
+**Required Secrets:** `PEXELS_API_KEY`, `IG_ACCESS_TOKEN`, `THREADS_ACCESS_TOKEN`, `GH_PAT` (fine-grained, this repo only, Secrets read/write).
+
+## License
+
+Source code is released under the [MIT License](LICENSE). Background photos are from [Pexels](https://www.pexels.com) under the Pexels License; per-image credits are in `output/<date>/credits.json`.
