@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-07",
+  "source_subject": "📊 每日簡報｜2026年12月7日（週一）",
+  "publish": true,
+  "cards": [
+    {
+      "kicker": "三關週",
+      "headline": "三關週定AI方向",
+      "body": "CME顯示12/9升息一碼機率約94.6%，同日博通公布財報、12/10公布美國CPI；台股12/4已跌2.57%至40,963點。",
+      "strategy": "升息已被定價，真正變數是2027年點陣圖與博通指引。\n台股先看4萬點與外資單日賣超是否超過500億。",
+      "bg_query": "federal reserve building night",
+      "bg_fallback": ["wall street night", "stock market screen dark"]
+    },
+    {
+      "kicker": "出口管制",
+      "headline": "台擬擴大晶片管制",
+      "body": "經濟部12/6表示將依台美對等貿易協定研議擴大高階晶片出口管制，多起AI伺服器轉運中國案已進入司法調查。",
+      "strategy": "灰色轉口通路恐萎縮，在美有合規產能者議價力上升。\n品項與生效日未公布，留意戰略性高科技貨品清單修訂。",
+      "bg_query": "cargo port night containers",
+      "bg_fallback": ["customs border night", "shipping dock dark"]
+    },
+    {
+      "kicker": "伺服器供應鏈",
+      "headline": "輝達重審台灣出貨",
+      "body": "輝達重新評估部分在台受管制產品出貨是否合規，台灣總部客戶上季貢獻約303億美元、占營收26.2%；仁寶、華碩否認停貨。",
+      "strategy": "風險較像出貨遞延加合規成本，而非砍單。\n廣達（2382）、緯創（3231）1月上旬12月營收是驗證點。",
+      "bg_query": "dark server room red light",
+      "bg_fallback": ["data center night", "server rack blue light"]
+    },
+    {
+      "kicker": "後量子密碼",
+      "headline": "巨頭加速轉向PQC",
+      "body": "OpenAI與Anthropic聲明AI發現的密碼學弱點「非立即威脅」，9家科技巨頭表示將加速轉向PQC；加密貨幣總市值單週約跌20%。",
+      "strategy": "不論弱點多嚴重，巨頭已承諾遷移，資安採購需求是真的。\n觀察NIST、CISA是否公布強制遷移時程。",
+      "bg_query": "digital lock cyber security dark",
+      "bg_fallback": ["binary code dark", "cryptocurrency dark"]
+    },
+    {
+      "kicker": "台積赴美",
+      "headline": "美國3奈米提前量產",
+      "body": "台積電亞利桑那擴廠動土，美國投資總額2,650億美元；第二座廠3奈米量產由2028年提前至2027年第三季，第三座廠已開工。",
+      "strategy": "管制收緊下，在美合規產能本身就有溢價。\n台積電（2330）1月中法說會，留意美國廠毛利稀釋幅度。",
+      "bg_query": "semiconductor fab night",
+      "bg_fallback": ["factory night lights", "arizona desert night"]
+    },
+    {
+      "kicker": "AI變現",
+      "headline": "OpenAI營收停滯",
+      "body": "WSJ報導OpenAI年化營收停在約500億美元，GPT-6.2上線計費出錯；據Reuters，募資目標由300億下修至約200億美元。",
+      "strategy": "變現速度追不上算力承諾，AI基建估值恐被重新檢視。\n12/9博通下季指引是否優於373億美元，可作檢驗。",
+      "bg_query": "dark office computer screen glow",
+      "bg_fallback": ["data center night"]
+    },
+    {
+      "kicker": "荷莫茲海峽",
+      "headline": "美軍F-16海峽墜毀",
+      "body": "美軍F-16於12/4在荷莫茲海峽附近墜毀、飛行員獲救，伊朗說法反覆且未提證據；布蘭特12/4結算91.63美元、跌1.4%。",
+      "strategy": "軍事密度升高，但油價反應遞減，市場更在意明年過剩。\n若CENTCOM認定遭擊落，油輪運價與保費將直接上揚。",
+      "bg_query": "fighter jet night sky",
+      "bg_fallback": ["oil tanker night sea"]
+    }
+  ],
+  "threads_text": "「升息、財報、CPI三關齊來，台灣晶片管制也要收緊」\n\n3 分鐘看完今天的世界大事和科技新知\n\n新聞延伸個股觀察與我的分析，在第一則留言👇\n\n這週三關，你覺得台股守得住4萬點嗎？\n#知日報 #台股 #FOMC",
+  "caption": "🎯 今天盯這幾檔台股（個人觀察，不是買賣建議）\n\n• 台積電（2330）\n亞利桑那3奈米提前到2027年第三季，經濟部又要擴大管制。管制打的是出貨端，我覺得在美國有合規產能的它反而比較抗壓。\n⏱ 一週左右（12/7～12/11），看12/10博通指引後外資回不回來\n\n• 世芯-KY（3661）\n博通是ASIC的指標，共識下季營收373億美元。指引超標，ASIC設計服務最直接；但碰上Fed偏鷹，我不想太早下結論。\n⏱ 短線，12/10～12/11兩天，看博通財報後開盤反應\n\n• 廣達（2382）\n輝達重審在台出貨，ODM首當其衝。我看比較像出貨遞延，不是砍單，但還沒驗證前我不會急著接。\n⏱ 放一個月看（到1/10前後），12月營收若月減超過兩成，這條線就壞了\n\n• 帆宣（6196）\n台積電美國第三座廠開工，還要蓋2座先進封裝廠，在美有據點的廠務商有活幹。川普喊的4,000億台積電沒證實，我先不算進去。\n⏱ 放一個月看（到1月中法說會），看美國擴產節奏有沒有再加碼\n\n⚠️ 以上是我看新聞的個人筆記，不構成投資建議。\n#知日報 #台股 #出口管制 #AI伺服器"
+}
