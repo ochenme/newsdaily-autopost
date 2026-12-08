@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-08",
+  "source_subject": "📊 每日簡報｜2026年12月8日（週二）",
+  "publish": true,
+  "cards": [
+    {
+      "kicker": "台股重挫",
+      "headline": "台股重摔2077點",
+      "body": "加權指數收38,886點、跌5.07%，為史上第4大跌點，台積電跌120元。外資僅賣超107億，新台幣反小升，賣壓主要來自內資與融資去槓桿。",
+      "strategy": "股崩匯穩，偏向去槓桿而非外資撤離，不宜追殺。\n38,000點能否守住，是本週大盤的關鍵支撐。",
+      "bg_query": "stock market crash red screen dark",
+      "bg_fallback": ["stock market night", "trading screen"]
+    },
+    {
+      "kicker": "輝達合規風暴",
+      "headline": "輝達延交季報",
+      "body": "輝達因內控重大缺失延後提交10-Q，並重查輸往台灣的管制品出貨。台灣總部客戶上季營收約303億美元、占26.2%，組裝廠出貨節奏恐受擾。",
+      "strategy": "台積電（2330）受影響有限，風險集中在伺服器組裝端。\n12/10黃仁勳閉門聽證與10-Q內容，是本週最大變數。",
+      "bg_query": "server data center dark blue",
+      "bg_fallback": ["data center", "computer chip"]
+    },
+    {
+      "kicker": "美國升息在即",
+      "headline": "CPI才是總開關",
+      "body": "路透調查93位經濟學家全數預期Fed於12/9升息一碼至4.00–4.25%。11月非農減少6,000人，10月核心PCE年增3.3%，停滯性通膨壓力浮現。",
+      "strategy": "12/10核心CPI月增若達0.3%以上，一月再升息將被定價。\n高估值科技股宜降低曝險，等數據落地再調整部位。",
+      "bg_query": "federal reserve building night",
+      "bg_fallback": ["bank building night", "dollar money"]
+    },
+    {
+      "kicker": "出口管制收緊",
+      "headline": "東南亞出貨卡關",
+      "body": "經濟部研議收緊先進晶片出口管制，配合美國BIS草案將新加坡、馬來西亞等列為需許可地區。技嘉東南亞約占伺服器業務20–25%，部分訂單待證。",
+      "strategy": "北美出貨比重高的鴻海（2317）、廣達（2382）相對安全。\n東南亞比重高的二線ODM，需留意許可證與12月營收。",
+      "bg_query": "cargo port containers night",
+      "bg_fallback": ["shipping port", "customs"]
+    },
+    {
+      "kicker": "AI敘事鬆動",
+      "headline": "市場改問變現",
+      "body": "特斯拉終止與SpaceX合併談判，股價約跌10%；OpenAI年化營收連兩月停在約500億美元。MiniMax M4在華為昇騰上逼近前沿表現，API價格約為對手五分之一。",
+      "strategy": "資金轉向只獎勵現金流與合規乾淨的公司。\n12/9博通財報指引，是驗證AI基建需求的第一個硬數據。",
+      "bg_query": "artificial intelligence abstract dark",
+      "bg_fallback": ["neural network", "technology dark"]
+    },
+    {
+      "kicker": "記憶體上游",
+      "headline": "DDR5載板漲15%",
+      "body": "三星今年第二度上調DDR5 IC載板採購價約15%，SK海力士也在洽談。業內指出標準化DRAM載板過去缺乏議價力，此次漲價反映供給極度吃緊。",
+      "strategy": "南電（8046）、景碩（3189）等載板廠毛利可望受惠。\n若1月長約談不成，恐僅是一次性補漲，宜看12月營收。",
+      "bg_query": "circuit board macro dark",
+      "bg_fallback": ["semiconductor", "electronics"]
+    },
+    {
+      "kicker": "資安衝擊營運",
+      "headline": "網攻癱瘓15座廠",
+      "body": "LG能源解決方案遭外部網攻，全球15座廠停產，12/7已有7座復工。日本今年最大IPO也因子公司雲端遭竊檔，被撤回上市核准。",
+      "strategy": "資安已從IT成本升級為停產與上市資格的營運風險。\n企業資安支出可望增加，資安服務需求具長線支撐。",
+      "bg_query": "cyber security hacker dark code",
+      "bg_fallback": ["cyber attack", "computer code"]
+    }
+  ],
+  "threads_text": "「台股重摔、Fed要升息、AI供應鏈被查合規」\n\n3 分鐘看完今天的世界大事和科技新知\n\n新聞延伸個股觀察與我的分析，在第一則留言👇\n\n跌了2000多點，你會趁機撿還是先觀望？\n#知日報 #台股 #國際新聞",
+  "caption": "🎯 今天盯這幾檔台股（個人觀察，不是買賣建議）\n\n• 鴻海（2317）\n輝達重查對台出貨，組裝廠一起被砍。但鴻海北美出貨比重高，前11月營收還破10兆，我覺得它是被錯殺的那一邊。前提是重查不要變成真的停單。\n⏱ 一週左右（12/8～12/15），看12/10黃仁勳聽證後有沒有停單消息\n\n• 南電（8046）\n三星今年第二次調漲DDR5載板約15%。原文沒點名台廠，是我自己推的，所以先小看。\n⏱ 放一個月看（到1/10前），12月營收月增有出來，這條線就成立\n\n• 中鋼（2002）\n財政部立案查中韓冷軋鋼傾銷，還有追溯條款，進口商應該會先觀望。我覺得1～2月盤價有機會調漲，但初判要到1月中。\n⏱ 一個月（到1月中），看經濟部損害初判\n\n• 台積電（2330）\n跌120元收最低，不過外資只賣107億、台幣還小升，比較像融資斷頭。我不急著接，等CPI。\n⏱ 短線，12/10～12/12，看CPI公布後外資回不回補\n\n⚠️ 以上是我看新聞的個人筆記，不構成投資建議。\n#知日報 #台股 #輝達 #升息"
+}
