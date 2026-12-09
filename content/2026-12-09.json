@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-09",
+  "source_subject": "📊 每日簡報｜2026年12月9日（週三）",
+  "publish": true,
+  "cards": [
+    {"kicker": "超級關卡週", "headline": "Fed升息看點陣圖",
+     "body": "市場預期Fed於12/9升息1碼至4.00–4.25%，FedWatch機率達96%。關鍵在點陣圖，若2027年中位數高於4.125%，10年債恐站穩5%。",
+     "strategy": "點陣圖若偏鷹，高估值科技股恐再修正一輪。\n台幣面臨貶值壓力，留意能否守住33.2。",
+     "bg_query": "federal reserve building night", "bg_fallback": ["stock market screen dark", "city skyline night"]},
+    {"kicker": "輝達風暴", "headline": "輝達10-Q大考",
+     "body": "輝達補交10-Q期限為12/9，黃仁勳12/10出席眾院聽證。股價四個交易日累跌逾16%，若逾期將觸發Nasdaq上市規範風險。",
+     "strategy": "如期交件可能引發空頭回補，逾期則權值股承壓。\n台積電（2330）、廣達（2382）短線隨事件波動。",
+     "bg_query": "computer chip dark macro", "bg_fallback": ["circuit board dark", "data center night"]},
+    {"kicker": "晶片轉運案", "headline": "管制延伸伺服器",
+     "body": "美司法部擴大起訴，指中國業者與新加坡Megaspeed合作，透過Super Micro伺服器轉運輝達晶片。監管焦點從GPU延伸至伺服器通路與網路互連。",
+     "strategy": "若BIS擴大東南亞許可要求，ODM出貨恐遞延。\n緯穎（6669）、技嘉（2376）留意東南亞訂單變化。",
+     "bg_query": "server rack data center dark", "bg_fallback": ["cargo port night", "network cables dark"]},
+    {"kicker": "台股震盪", "headline": "外資賣超249億",
+     "body": "台股12/7重挫5.07%後，12/8震盪千點收紅90點至38,976點。外資賣超擴大至249億元，台幣貶至32.979，賣壓轉向外資調節。",
+     "strategy": "盤中低點38,244是反彈成敗關鍵。\nFOMC後若台幣貶破33.2，宜降低持股水位。",
+     "bg_query": "taipei skyline night", "bg_fallback": ["stock chart red dark", "trading screen night"]},
+    {"kicker": "營收創新高", "headline": "基本面未轉弱",
+     "body": "國巨11月營收突破180億元創新高，南亞、群聯、BBU廠同步創高。美國10月對台逆差擴大至253億美元，顯示AI實體需求仍強。",
+     "strategy": "股價與營收背離，較像評價修正而非需求轉弱。\n國巨（2327）、AES-KY（6781）可留意修復。",
+     "bg_query": "electronic components macro dark", "bg_fallback": ["factory night lights", "circuit board dark"]},
+    {"kicker": "金融資安", "headline": "台壽個資外洩",
+     "body": "金管會證實台灣人壽系統遭植入後門，初估54.5萬筆個資受影響；永豐銀418名客戶遭轉走約4,176萬元。英特爾承諾2030年前導入PQC。",
+     "strategy": "資安正從成本中心轉為合規硬需求。\n力旺（3529）、信驊（5274）屬獨立於輝達風暴的題材。",
+     "bg_query": "cyber security lock dark", "bg_fallback": ["hacker code screen dark", "binary code dark"]}
+  ],
+  "threads_text": "「Fed升息、輝達大考、外資還在賣」\n\n3 分鐘看完今天的世界大事和科技新知\n\n新聞延伸個股觀察與我的分析，在第一則留言👇\n\n這週連三關，你會先抱現金觀望嗎？\n#知日報 #台股 #Fed升息",
+  "caption": "🎯 今天盯這幾檔台股（個人觀察，不是買賣建議）\n\n• 國巨（2327）\n11月營收破180億創新高，股價卻被輝達拖著跌。我覺得這比較像錯殺，需求沒變弱。不過大盤還沒止穩，不急著接。\n⏱ 一個月左右（12/10～1/10），看12月營收是不是還在高檔\n\n• 台積電（2330）\n12/8又跌10元，外資在賣。它本身沒出事，我看是被輝達10-Q跟聽證牽著走。\n⏱ 短線，12/10～12/11兩個交易日，看輝達有沒有如期交件\n\n• 力旺（3529）\n台壽、永豐銀接連出事，英特爾又喊2030年前全面PQC，這條線跟輝達無關。但「換機潮」現在還只是說法。\n⏱ 放一個月看（到1月中），12/15台壽報告跟金管會怎麼罰是第一個訊號\n\n• 緯穎（6669）\n晶片轉運案扯到伺服器通路，我覺得ODM最尷尬。目前只是個案起訴，還沒變成管制。\n⏱ 一週左右（12/10～12/18），BIS東南亞許可如果定案，我會先避開\n\n⚠️ 以上是我看新聞的個人筆記，不構成投資建議。\n#知日報 #台股 #輝達 #資安"
+}
