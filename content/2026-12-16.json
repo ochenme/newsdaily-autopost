@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-16",
+  "source_subject": "📊 每日簡報｜2026年12月16日（週三）",
+  "publish": true,
+  "cards": [
+    {
+      "kicker": "AI資本支出",
+      "headline": "甲骨文財報藏隱憂",
+      "body": "Oracle營收年增38%、股價漲約10%，但積壓訂單季減260億美元；全年資本支出指引不變，換算下半年單季支出約比上季少一半。",
+      "strategy": "這個客戶的拉貨高峰可能已過，伺服器與散熱鏈宜保守。\n下季積壓訂單能否回到6,640億美元以上，是驗證關鍵。",
+      "bg_query": "data center corridor dark",
+      "bg_fallback": [
+        "server room dark",
+        "stock chart dark"
+      ]
+    },
+    {
+      "kicker": "台股破底",
+      "headline": "投信成最大賣方",
+      "body": "台股12/15跌926點，收36,102點，失守前低；投信單日賣超約214億元，遠高於外資的90億元，外資期貨淨空單逾9.3萬口。",
+      "strategy": "賣壓主體已轉為本土投信，只看外資容易誤判。\n淨空單降至9萬口以下且守住36,000點，才偏向止穩。",
+      "bg_query": "stock market screen dark",
+      "bg_fallback": [
+        "taipei skyline night",
+        "city night lights"
+      ]
+    },
+    {
+      "kicker": "晶片出口管制",
+      "headline": "輝達傳停四款晶片",
+      "body": "路透引述知情人士，輝達暫停四款合規AI晶片對中出貨，原因與期限不明；輝達未立即回應，中港客戶上季貢獻營收110.5億美元。",
+      "strategy": "美商務部長12/17赴參院作證，東南亞許可是焦點。\n技嘉（2376）、華碩（2357）有相關訂單未交，風險較高。",
+      "bg_query": "computer chip dark macro",
+      "bg_fallback": [
+        "circuit board dark",
+        "cargo port night"
+      ]
+    },
+    {
+      "kicker": "台灣央行",
+      "headline": "升息半碼成主流",
+      "body": "央行12/17開理監事會，63.6%受訪金融業者預期升息半碼，重貼現率將升至2.125%；11月CPI年增2.53%，連七個月高於2%。",
+      "strategy": "半碼已接近共識，重點在聲明稿是否暗示3月再升。\n若措辭偏緊，銀行利差受惠，營建與高融資個股承壓。",
+      "bg_query": "bank building columns night",
+      "bg_fallback": [
+        "taipei skyline night",
+        "coins dark background"
+      ]
+    },
+    {
+      "kicker": "美國通膨",
+      "headline": "核心物價倍於預期",
+      "body": "美國11月核心PPI月增0.4%，為預期兩倍；整體PPI雖月減0.1%，主要靠汽油下跌，市場估1月升息機率約85%。",
+      "strategy": "油價回落尚難換來降息，高估值族群仍受利率壓抑。\n升息機率若跌破70%，才是市場預期轉向的訊號。",
+      "bg_query": "federal reserve building night",
+      "bg_fallback": [
+        "washington night",
+        "us dollar dark"
+      ]
+    },
+    {
+      "kicker": "記憶體週期",
+      "headline": "DRAM傳後年轉跌",
+      "body": "Omdia預估DRAM價格2027年再漲30%，2028年轉跌12%；集邦上月則預估，NAND合約價明年第二季起全品項走跌。",
+      "strategy": "NAND先弱、DRAM後弱，群聯（8299）等業者先承壓。\n美光財報台灣12/18清晨公布，留意明年資本支出與長約。",
+      "bg_query": "memory chip dark macro",
+      "bg_fallback": [
+        "semiconductor dark",
+        "circuit board dark"
+      ]
+    },
+    {
+      "kicker": "國防預算",
+      "headline": "無人機標案322億",
+      "body": "國防部公告採購5型共2,299套無人機，金額321.94億元，預計1月開標；雷虎、亞航等個股12/15逆勢漲停。",
+      "strategy": "題材有預算支撐，但漲停反映的是標案，並非得標。\n雷虎（8033）等個股宜待1月開標結果，再評估實質訂單。",
+      "bg_query": "military drone night sky",
+      "bg_fallback": [
+        "drone silhouette dusk",
+        "drone dark"
+      ]
+    },
+    {
+      "kicker": "AI電腦操控",
+      "headline": "用說的就能操控電腦",
+      "body": "OpenAI推出Skydive，以語音即時操控電腦，先上macOS；官方稱比現有語音功能快17倍，每月100美元方案每週約可用5小時。",
+      "strategy": "額度以小時計，顯示即時AI代理的算力成本仍高。\n後續觀察Windows版時程，以及語音誤觸發的資安風險。",
+      "bg_query": "laptop dark room neon",
+      "bg_fallback": [
+        "sound wave dark",
+        "code screen dark"
+      ]
+    }
+  ],
+  "threads_text": "「甲骨文訂單縮水、台股破底，央行可能升息」\n\n3 分鐘看完今天的世界大事和科技新知\n\n新聞延伸個股觀察與我的分析，在第一則留言👇\n\n台股跌破前低，你會撿便宜還是再等等？\n#知日報 #台股 #央行",
+  "caption": "🎯 今天盯這幾檔台股（個人觀察，不是買賣建議）\n\n• 台積電（2330）\n昨天跌2.44%收2,000元。這波賣最兇的是投信，不是外資，我覺得比較像減碼，公司本身沒出事。但賣壓沒停，我不急著接。\n⏱ 短線，12/16～12/18，看投信賣超有沒有縮到百億以下\n\n• 雷虎（8033）\n國防部要買322億元的無人機，昨天逆勢漲停。不過這只是有標案，誰得標還不知道，追漲停我不敢。\n⏱ 放一個月看（到1月底），等開標結果\n\n• 群聯（8299）\n集邦估NAND明年Q2起全面走跌，手上庫存多的會先痛。我偏保守，先看美光怎麼說。\n⏱ 一週左右（12/18～12/24，12/25休市），看美光財報後的股價反應\n\n• 技嘉（2376）\n東南亞訂單還沒交，美國要是真的撤照，延後就會變取消。這檔我繼續不碰。\n⏱ 先看12/17美國參院聽證，再看1月上旬公布的12月營收\n\n⚠️ 以上是我看新聞的個人筆記，不構成投資建議。\n#知日報 #台股 #無人機 #記憶體"
+}
