@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-17",
+  "source_subject": "📊 每日簡報｜2026年12月17日（週四）",
+  "publish": true,
+  "cards": [
+    {
+      "kicker": "台股反彈",
+      "headline": "指數漲了外資沒跟",
+      "body": "台股12/16漲764點，收36,866點，較盤中低點拉回逾2,000點；外資僅買超0.56億元，台指期淨空單反增至99,571口。",
+      "strategy": "買盤主力是自營商，研判偏空單回補，非外資回流。\n外資單日買超逾200億、空單低於9萬口，反彈才穩固。",
+      "bg_query": "stock market screen dark",
+      "bg_fallback": [
+        "taipei skyline night",
+        "city night lights"
+      ]
+    },
+    {
+      "kicker": "川習會",
+      "headline": "晶片鬆綁僅中方說",
+      "body": "中方通稿稱川普願向中國出口更多晶片，截至12/17清晨白宮未證實，也未宣布延長貿易休戰；美商務部長12/17晚赴參院作證。",
+      "strategy": "消息未獲美方證實前，不宜當成管制鬆綁來布局。\n技嘉（2376）、華碩（2357）的東南亞訂單風險仍在。",
+      "bg_query": "computer chip dark macro",
+      "bg_fallback": [
+        "circuit board dark",
+        "cargo port night"
+      ]
+    },
+    {
+      "kicker": "台積電赴美",
+      "headline": "德州廠首期226億",
+      "body": "台積電將在德州布拉索斯郡設廠，首期投資226億美元，目標2奈米或更先進製程；經濟部長稱，2030年前1.6奈米只在台灣生產。",
+      "strategy": "短期不影響台灣產能，但海外成本對毛利率形成壓力。\n留意在美有據點的廠務與特化業者，12/24前看稅務減免。",
+      "bg_query": "semiconductor factory night",
+      "bg_fallback": [
+        "texas night skyline",
+        "construction crane night"
+      ]
+    },
+    {
+      "kicker": "記憶體",
+      "headline": "蘋果簽美光長約",
+      "body": "Apple承諾採購美光約85億美元記憶體，供貨廠2028年投產；但現貨DDR5均價單日跌1.32%，長約與現貨訊號分歧。",
+      "strategy": "美光財報台灣12/18清晨公布，毛利率財測86%是分界。\n若低於86%，南亞科（2408）等記憶體股恐同步承壓。",
+      "bg_query": "memory chip dark macro",
+      "bg_fallback": [
+        "semiconductor dark",
+        "circuit board dark"
+      ]
+    },
+    {
+      "kicker": "中東局勢",
+      "headline": "油價單日漲逾3%",
+      "body": "布蘭特原油12/16漲3.62%，收86.18美元，伊朗稱開始打破美軍封鎖，美國庫存也意外下降；IEA下修2027年供給過剩估值。",
+      "strategy": "跌回83美元以下，供給過剩仍是主線；站回90則轉向。\n油價續升將削弱通膨緩衝，航空與石化成本壓力較大。",
+      "bg_query": "oil tanker night sea",
+      "bg_fallback": [
+        "oil refinery night",
+        "ocean night dark"
+      ]
+    },
+    {
+      "kicker": "全球央行",
+      "headline": "四央行接連決議",
+      "body": "台灣、歐、英、日央行12/17至18日接連決議，市場預期歐英日各升息1碼；台灣63.6%受訪者估升半碼，重貼現率至2.125%。",
+      "strategy": "日銀升息已反映在價格，重點在央行如何談下一步。\n日圓若急升，套利交易平倉恐衝擊台日科技股。",
+      "bg_query": "bank building columns night",
+      "bg_fallback": [
+        "tokyo night skyline",
+        "coins dark background"
+      ]
+    },
+    {
+      "kicker": "成熟製程",
+      "headline": "聯電再加碼361億",
+      "body": "聯電資本預算增加361億元至1,389億元，增幅35.2%，並與Silicon Box合作面板級封裝；公司未說明地點與產能配置。",
+      "strategy": "設備與廠務可望受惠，聯電（2303）則須承擔折舊壓力。\n下次法說能否交代客戶預付款與稼動率，是判斷關鍵。",
+      "bg_query": "semiconductor wafer dark",
+      "bg_fallback": [
+        "clean room dark",
+        "circuit board dark"
+      ]
+    },
+    {
+      "kicker": "AI監管",
+      "headline": "四州提告AI巨頭",
+      "body": "美國四州檢察長跨黨派提告OpenAI、Anthropic、Google、Meta等業者，要求獨立監督員認定安全前，禁止訓練新的高風險模型。",
+      "strategy": "近期觀察法院是否排定禁制令聽證，而非最終判決。\n若聽證成立，算力租賃業者承壓，第三方評測需求升溫。",
+      "bg_query": "courthouse columns night",
+      "bg_fallback": [
+        "gavel dark",
+        "server room dark"
+      ]
+    }
+  ],
+  "threads_text": "「股市油價都先漲了，證據還沒到」\n\n3 分鐘看完今天的世界大事和科技新知\n\n新聞延伸個股觀察與我的分析，在第一則留言👇\n\n這波台股反彈，你會追還是先等等？\n#知日報 #台股 #美光",
+  "caption": "🎯 今天盯這幾檔台股（個人觀察，不是買賣建議）\n\n• 漢唐（2404）\n台積電德州廠首期就要226億美元，蓋廠一定要找廠務，我覺得漢唐有機會分到。不過這是我推的，還沒看到訂單。\n⏱ 一週左右（12/17～12/24），看德州的稅務減免簽不簽\n\n• 聯電（2303）\n資本預算又加361億，離上次調整不到兩個月。膽子很大，可是沒講產能怎麼配，我怕折舊先來、訂單後到。\n⏱ 放一個多月看（到1月底），等法說交代客戶預付款\n\n• 南亞科（2408）\nApple跟美光簽長約是好消息，但DDR5現貨價在跌。兩邊訊號打架，我先不猜。\n⏱ 短線，12/18～12/24（12/25休市），看美光毛利率財測有沒有守住86%\n\n• 技嘉（2376）\n「更多晶片」目前只有北京在講，東南亞訂單的風險也還在。我繼續不碰。\n⏱ 就看12/17晚上美國參院聽證，12/18開盤會反應\n\n⚠️ 以上是我看新聞的個人筆記，不構成投資建議。\n#知日報 #台股 #台積電 #記憶體"
+}
