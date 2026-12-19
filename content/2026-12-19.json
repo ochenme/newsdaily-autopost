@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-19",
+  "source_subject": "📊 每日簡報｜2026年12月19日（週六）",
+  "publish": true,
+  "cards": [
+    {
+      "kicker": "全球緊縮",
+      "headline": "四大央行齊升息",
+      "body": "Fed升至4.00–4.25%、ECB存款利率2.75%、台灣央行2.125%、日銀1.5%創31年新高；10年期美債逼近5%，市場押1月Fed再升息約85%。",
+      "strategy": "降息加AI的估值環境已結束，資產重回看現金流。\n10年期美債若收盤站上5%，成長股估值將再受壓。",
+      "bg_query": "central bank building night",
+      "bg_fallback": ["bank columns dark", "city night skyline"]
+    },
+    {
+      "kicker": "晶片管制",
+      "headline": "晶片將可遠端停用",
+      "body": "美商務部長盧特尼克稱一個月內出規則，受管制晶片須內建定位與失效機制；BIS實體清單同步新增47個實體，其中台灣占12筆。",
+      "strategy": "合規出貨能力成新門檻，二線伺服器通路風險升高。\n直供雲端大廠的緯穎（6669）、廣達（2382）相對穩健。",
+      "bg_query": "computer chip dark macro",
+      "bg_fallback": ["circuit board dark", "server room dark"]
+    },
+    {
+      "kicker": "伊朗攻擊油輪",
+      "headline": "布蘭特重回90關口",
+      "body": "伊朗24小時內擊中至少8艘油輪，創開戰以來單日紀錄；布蘭特原油12/17結算89.66美元、漲4.04%，兩天累計上漲7.8%。",
+      "strategy": "結算價站上90.18即視為突破，通膨壓力將再升溫。\n亞洲煉油、航空與能源進口國承壓，油輪運價受惠。",
+      "bg_query": "oil tanker night sea",
+      "bg_fallback": ["oil refinery night", "ocean night dark"]
+    },
+    {
+      "kicker": "台灣央行",
+      "headline": "升息半碼房貸鬆綁",
+      "body": "央行結束連10次凍漲，重貼現率升至2.125%；同時刪除自然人第二戶貸款成數限制，第三戶以上與法人上限由3成提高到4成。",
+      "strategy": "價格緊、數量鬆的組合，銀行利差最直接受惠。\n12月CPI若達2.2%以上，3月再升息機率將提高。",
+      "bg_query": "taipei skyline night",
+      "bg_fallback": ["bank building night", "city night lights"]
+    },
+    {
+      "kicker": "記憶體",
+      "headline": "營收創高股價反跌",
+      "body": "美光季營收636.1億美元、年增366%，毛利率87%，2027年HBM已售罄；但CEO點名出口管制與資料中心融資等逆風，盤後跌約4.3%。",
+      "strategy": "好數字不再推升股價，研判記憶體週期接近頂部。\n南亞科（2408）、華邦電（2344）宜看1月DRAM合約價。",
+      "bg_query": "memory chip dark macro",
+      "bg_fallback": ["semiconductor dark", "circuit board dark"]
+    },
+    {
+      "kicker": "台股籌碼",
+      "headline": "現貨買超期貨加空",
+      "body": "台股12/18收38,437點、漲0.44%，本週累計漲1,622點；外資現貨買超207.71億元，台指期淨空單卻增至104,631口。",
+      "strategy": "研判為現貨回補加期貨避險，外資尚未翻多。\n空單回落至9萬口以下、守住38,000點才算轉強。",
+      "bg_query": "stock market screen dark",
+      "bg_fallback": ["taipei skyline night", "city night lights"]
+    },
+    {
+      "kicker": "半導體技術",
+      "headline": "晶背供電台灣無豁免",
+      "body": "美國將晶背供電相關EDA與製程技術納入出口管制，台灣屬A:6分組不適用例外；經濟部稱台積電將率先在台量產，並向美方爭取便利。",
+      "strategy": "A16客戶的tape-out時程是第一個檢驗點。\n創意（3443）、世芯（3661）取得新版EDA的進度需追蹤。",
+      "bg_query": "semiconductor wafer dark",
+      "bg_fallback": ["clean room dark", "circuit board dark"]
+    },
+    {
+      "kicker": "AI電力",
+      "headline": "核二送再運轉計畫",
+      "body": "台電12/18向主管機關送交核二再運轉計畫，是AI用電缺口在供給端的第一個實質動作；核安會何時受理、核三是否跟進仍待觀察。",
+      "strategy": "審查時程若訂在2027年內，重電與機電維護受惠。\n中興電（1513）、華城（1519）可列入中期觀察。",
+      "bg_query": "nuclear power plant night",
+      "bg_fallback": ["power lines night", "electric grid dark"]
+    }
+  ],
+  "threads_text": "「央行一起升息，晶片管制還在加碼」\n\n3 分鐘看完今天的世界大事和科技新知\n\n新聞延伸個股觀察與我的分析，在第一則留言👇\n\n利率逼近5%，你會減碼成長股嗎？\n#知日報 #台股 #升息",
+  "caption": "🎯 今天盯這幾檔台股（個人觀察，不是買賣建議）\n\n• 緯穎（6669）\n美國要晶片內建失效機制，實體清單台灣一口氣12筆。我覺得接下來比的是誰能乾淨出貨，直接供雲端大廠的反而比較穩。但規則草案還沒出，先別想太多。\n⏱ 一週左右（12/21～12/25），看12/22聯邦公報其餘8筆台灣名單是誰\n\n• 華城（1519）\n台電真的把核二再運轉計畫送出去了，缺電這條線終於有實際動作。不過審查要多久還不知道。\n⏱ 放一個月看（到1月底），看核安會什麼時候受理\n\n• 南亞科（2408）\n美光數字超好股價卻跌，外資也在賣。我看這比較像週期頂部的味道，我先不碰。\n⏱ 一個月左右（到1月中），看1月DRAM合約價季增有沒有低於5%\n\n• 創意（3443）\n晶背供電的EDA被管，台灣沒拿到豁免。我比較擔心的是新版工具會不會拖到，這會卡設計服務。\n⏱ 放到1月中台積電法說，看有沒有提到\n\n⚠️ 以上是我看新聞的個人筆記，不構成投資建議。\n#知日報 #台股 #晶片管制 #升息"
+}
