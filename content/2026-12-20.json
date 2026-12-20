@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-20",
+  "source_subject": "📊 每日簡報｜2026年12月20日（週日）",
+  "publish": true,
+  "cards": [
+    {
+      "kicker": "晶片管制",
+      "headline": "台灣通路首當其衝",
+      "body": "BIS實體清單新增47個實體，台灣8家公司加2名個人入列，含德晉、優必達台灣與多家物流商；盧特尼克稱一個月內出規則，走私晶片將被停用。",
+      "strategy": "管制成本正下壓到中小通路與物流商，合規成新門檻。\n智邦（2345）已暫停往來，12/22聯邦公報筆數是關鍵。",
+      "bg_query": "computer chip dark macro",
+      "bg_fallback": ["server room dark", "cargo port night"]
+    },
+    {
+      "kicker": "記憶體分化",
+      "headline": "HBM強標準型轉弱",
+      "body": "韓媒報導阿里、字節、騰訊要求重談記憶體長約；512Gb TLC NAND晶圓現貨價連兩週下跌20.46%、6.89%，華邦電12/18跌停，華為則缺HBM。",
+      "strategy": "非全面反轉，而是HBM與利基型記憶體走向分化。\n南亞科（2408）、華邦電（2344）宜等1月合約價確認。",
+      "bg_query": "memory chip dark macro",
+      "bg_fallback": ["semiconductor dark", "circuit board dark"]
+    },
+    {
+      "kicker": "全球緊縮",
+      "headline": "日銀升息31年新高",
+      "body": "日銀升息至1.5%、投票7比2，台灣央行升半碼、ECB升1碼；紐約Fed總裁Williams認為AI熱潮已成推升通膨的持續力量。",
+      "strategy": "AI資本支出推升通膨、利率再墊高融資成本的循環成形。\n舉債蓋算力者最脆弱，有現金流的雲端大廠相對抗壓。",
+      "bg_query": "tokyo skyline night",
+      "bg_fallback": ["central bank building night", "city night skyline"]
+    },
+    {
+      "kicker": "伊朗攻擊油輪",
+      "headline": "布蘭特週漲約6%",
+      "body": "伊朗24小時內擊中至少8艘油輪，創2月開戰以來單日最多；布蘭特12/18結算90.01美元。但JPMorgan指中東原油出口仍為戰前的110%。",
+      "strategy": "頭條風險與實際供給拉扯，溢價上方空間受限。\n站穩90.18才算定價斷供，跌回83以下則溢價消退。",
+      "bg_query": "oil tanker night sea",
+      "bg_fallback": ["oil refinery night", "ocean night dark"]
+    },
+    {
+      "kicker": "台股輪動",
+      "headline": "資金換到工業電腦",
+      "body": "台股12/18高低震盪1,278點，終場漲170點；台積電單檔貢獻約284點，華邦電跌停、櫃買跌1.14%，研華漲停、電機機械類漲4.02%。",
+      "strategy": "電子股內部換手，記憶體與ABF材料讓位給機電族群。\n研華（2395）代表的Physical AI族群可列入觀察。",
+      "bg_query": "stock market screen dark",
+      "bg_fallback": ["taipei skyline night", "city night lights"]
+    },
+    {
+      "kicker": "台灣央行",
+      "headline": "升息同時鬆綁房貸",
+      "body": "央行升息半碼至2.125%，約18年新高；同時取消自然人第2戶貸款成數上限，法人、豪宅與第3戶以上上限由3成放寬至4成。",
+      "strategy": "價格緊、數量鬆，金融利差與營建股同步受惠。\n新台幣若續貶破33.2，代表升息擋不住資金外流。",
+      "bg_query": "taipei skyline night",
+      "bg_fallback": ["bank building night", "city night lights"]
+    },
+    {
+      "kicker": "AI即時影音",
+      "headline": "AI開始持續看世界",
+      "body": "OpenAI在ChatGPT加入即時視訊與螢幕分享，付費方案用GPT-Live-1.2；Thinking Machines同週推出即時互動模型，即時多模態成12月主戰場。",
+      "strategy": "影像推論長時間占用GPU，算力與HBM需求再加分。\n單一功能的翻譯、客服類App將首當其衝。",
+      "bg_query": "smartphone camera dark",
+      "bg_fallback": ["video call screen dark", "technology dark"]
+    },
+    {
+      "kicker": "AI電力",
+      "headline": "核二計畫送審查",
+      "body": "台電將核二再運轉計畫送交核安會，兩部機合計約1.97GW；乾式貯存仍待運轉執照，未給重啟時程，核三自主檢查需18個月到2年。",
+      "strategy": "研判最快2028年前後重啟，對2027年缺口幫助有限。\n華城（1519）等重電題材面大於實質面，宜中期看待。",
+      "bg_query": "nuclear power plant night",
+      "bg_fallback": ["power lines night", "electric grid dark"]
+    }
+  ],
+  "threads_text": "「AI還是很熱，但錢跟許可證開始卡關」\n\n3 分鐘看完今天的世界大事和科技新知\n\n新聞延伸個股觀察與我的分析，在第一則留言👇\n\n記憶體開始分化，你會先換到工業電腦嗎？\n#知日報 #台股 #晶片管制",
+  "caption": "🎯 今天盯這幾檔台股（個人觀察，不是買賣建議）\n\n• 研華（2395）\n週五台股震了1,278點，記憶體被殺，研華卻漲停。我覺得資金是在電子股裡換手，不是撤出。不過漲停隔天常常有獲利了結，我不追高。\n⏱ 一週左右（12/21～12/24），看量能能不能站上8,000億\n\n• 智邦（2345）\n往來的物流商被列進實體清單，它已經先切割暫停往來。我看本業沒事，但市場會先怕「還牽連誰」。\n⏱ 短線，12/22聯邦公報出來那幾天，看正式名單有沒有再多\n\n• 華邦電（2344）\n中國雲端廠喊重談長約、NAND現貨連兩週跌，週五直接跌停。我先不接刀，等數字說話。\n⏱ 放一個月看（到1月中），1月DRAM合約價季增如果掉到5%以下，週期見頂這條線就成立\n\n• 中信金（2891）\n央行升息半碼，銀行利差小幅受惠，週五外資最大買超就是它。漲幅有限，我當防守看。\n⏱ 一個月左右（到1月中），看新台幣能不能回到33.0以下\n\n⚠️ 以上是我看新聞的個人筆記，不構成投資建議。\n#知日報 #台股 #晶片管制 #記憶體"
+}
