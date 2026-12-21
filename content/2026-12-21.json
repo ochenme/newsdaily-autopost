@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-21",
+  "source_subject": "📊 每日簡報｜2026年12月21日（週一）",
+  "publish": true,
+  "cards": [
+    {
+      "kicker": "晶片管制",
+      "headline": "管制追到物流商",
+      "body": "BIS實體清單新增10家台灣公司與2名台籍人士，以物流、報關業者為主，理由是轉運先進晶片與伺服器給未授權用戶；經濟部將清查出口紀錄。",
+      "strategy": "管制從「賣給誰」延伸到「怎麼運」，合規成本外溢。\n智邦（2345）英文名被列為別名，12/22聯邦公報是關鍵。",
+      "bg_query": "cargo port night containers",
+      "bg_fallback": ["logistics warehouse dark", "computer chip dark"]
+    },
+    {
+      "kicker": "伺服器出貨",
+      "headline": "華碩暫停東南亞單",
+      "body": "華碩董事長施崇棠證實已暫停東南亞部分AI伺服器出貨，並向主管機關申請核准，供貨優先改為歐美雲端客戶，否認是Nvidia要求。",
+      "strategy": "研判是出貨遞延而非訂單消失，華碩（2357）衝擊有限。\n以東南亞客戶為主的組裝廠，12月營收恐現斷層。",
+      "bg_query": "server room dark blue",
+      "bg_fallback": ["data center dark", "technology dark"]
+    },
+    {
+      "kicker": "晶片定位",
+      "headline": "走私晶片將被停用",
+      "body": "美國商務部長Lutnick在參院聽證表示，一個月內出規則，要求以軟體追蹤受管制晶片位置，進入中國即讓晶片失效，並點名Nvidia。",
+      "strategy": "硬體信任根與遠端認證需求浮現，信驊（5274）可觀察。\n東南亞資料中心採購與通路將首當其衝。",
+      "bg_query": "computer chip dark macro",
+      "bg_fallback": ["circuit board dark", "semiconductor dark"]
+    },
+    {
+      "kicker": "伊朗攻擊油輪",
+      "headline": "布蘭特重回90美元",
+      "body": "伊朗12/16至17攻擊油輪創開戰以來單日新高，至少6艘在荷莫茲一帶遇襲；布蘭特2月期貨12/18結算90.01美元，週線約漲6%。",
+      "strategy": "JPMorgan指中東原油出口達戰前110%，供給並未中斷。\n航空與塑化股不宜追高，連3日站穩90美元再調整看法。",
+      "bg_query": "oil tanker night sea",
+      "bg_fallback": ["oil refinery night", "ocean night dark"]
+    },
+    {
+      "kicker": "全球緊縮",
+      "headline": "PCE成聖誕週大考",
+      "body": "日銀升息至1.5%創1995年來新高，日圓仍在161上方；Fed、ECB、日銀與台灣央行10天內同步升息，美10年債殖利率約4.987%。",
+      "strategy": "12/23核心PCE月增若達0.4%，1月Fed升息幾乎確定。\n高估值成長股宜降槓桿，USD/JPY 162是警戒線。",
+      "bg_query": "tokyo skyline night",
+      "bg_fallback": ["central bank building night", "city night skyline"]
+    },
+    {
+      "kicker": "記憶體循環",
+      "headline": "美光財報好卻重挫",
+      "body": "美光FQ1營收636.1億美元優於預期，但毛利率指引持平約87%、上半年資本支出由250億降至240億美元，股價跌約7至8%。",
+      "strategy": "週期分化：HBM仍強，標準型DRAM與NAND先轉弱。\n南亞科（2408）、華邦電（2344）宜等1月合約價確認。",
+      "bg_query": "memory chip dark macro",
+      "bg_fallback": ["semiconductor dark", "circuit board dark"]
+    },
+    {
+      "kicker": "國防無人機",
+      "headline": "340億標案啟動",
+      "body": "國防部無人機案約321.94億元、2,299套，預計2027/1/15招標；海軍無人艇約120艘、19.86億元。上週雷虎漲17.89%、亞航漲13.4%。",
+      "strategy": "股價已先反映題材，預算能否動支是關鍵變數。\n雷虎（8033）看1/15是否如期招標，延後恐降溫。",
+      "bg_query": "military drone night sky",
+      "bg_fallback": ["drone dark", "navy ship night"]
+    },
+    {
+      "kicker": "AI即時語音",
+      "headline": "AI學會邊聽邊說",
+      "body": "Google、Thinking Machines與OpenAI一週內接連推出全雙工即時語音模型，可同時看、聽、說，不必輪流發言；Gemini開口延遲約0.41秒。",
+      "strategy": "低延遲推論推升終端NPU需求，聯發科（2454）可觀察。\n客服外包與單純語音辨識供應商將受衝擊。",
+      "bg_query": "smartphone voice assistant dark",
+      "bg_fallback": ["sound wave dark", "technology dark"]
+    }
+  ],
+  "threads_text": "「美國管晶片、全球在升息，台灣夾在中間」\n\n3 分鐘看完今天的世界大事和科技新知\n\n新聞延伸個股觀察與我的分析，在第一則留言👇\n\n12/23 PCE 出來前，你會先減碼科技股嗎？\n#知日報 #台股 #晶片管制",
+  "caption": "🎯 今天盯這幾檔台股（個人觀察，不是買賣建議）\n\n• 華碩（2357）\n施崇棠自己出來講，東南亞部分伺服器先停，改供歐美雲端。我覺得這是出貨往後延，不是單子沒了，但市場會先打折。\n⏱ 放三週看（到1月上旬），12月伺服器營收月增率出來再判斷\n\n• 信驊（5274）\nLutnick說一個月內要晶片能定位、走私就停用。真的落地的話，BMC這種管理晶片我覺得跑不掉，但規則還沒出，先當題材。\n⏱ 一個月左右（12/22～1月中），看BIS草案寫的是「追蹤」還是「停用」\n\n• 雷虎（8033）\n無人機標案321億、預計1/15招標，上週已經漲了17.89%。我覺得題材是真的，但價格跑在前面，我不追。\n⏱ 短中線（到1/15），如期招標才算數，延後就降溫\n\n• 南亞科（2408）\n美光財報很好卻跌了7、8%，市場在怕標準型記憶體見頂。我先觀望，不急著抄底。\n⏱ 放一個月看（到1月中），DRAM合約價季漲如果掉到5%以下就先避開\n\n⚠️ 以上是我看新聞的個人筆記，不構成投資建議。\n#知日報 #台股 #晶片管制 #記憶體"
+}
