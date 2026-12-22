@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-22",
+  "source_subject": "📊 每日簡報｜2026年12月22日（週二）",
+  "publish": true,
+  "cards": [
+    {
+      "kicker": "晶片管制立法",
+      "headline": "晶片管制升級成法律",
+      "body": "參院無異議通過出口管制法案S.6088，禁售Blackwell級晶片予中國、要求追蹤流向並施壓盟國限縮設備維修；KLA、應材盤中跌逾5%。",
+      "strategy": "維修無法提前囤貨，中國設備服務收入首當其衝。\n眾院結果與川普簽署前，伺服器族群波動恐放大。",
+      "bg_query": "capitol building night",
+      "bg_fallback": [
+        "computer chip dark",
+        "semiconductor dark"
+      ]
+    },
+    {
+      "kicker": "台股籌碼",
+      "headline": "外資買現貨空期貨",
+      "body": "台股12/21大漲1,083點收39,520.69點，外資買超472億元，台指期淨空單卻增至107,488口，成交值縮至7,250億元。",
+      "strategy": "研判為避險式回補，尚難視為翻多。\n量能破8,000億、空單降至10萬口下才確認轉強。",
+      "bg_query": "stock market screen dark",
+      "bg_fallback": [
+        "taipei night skyline",
+        "finance chart dark"
+      ]
+    },
+    {
+      "kicker": "全球緊縮",
+      "headline": "美債殖利率重回5%",
+      "body": "美10年期殖利率盤中重回5%，為兩週來首見；轉述CME FedWatch的來源顯示1月升息機率約82至85%，Fed利率現為4.00至4.25%。",
+      "strategy": "12/23 PCE須分開看整體與核心，核心偏高將壓估值。\n高本益比成長股宜控制部位，待殖利率收盤確認。",
+      "bg_query": "wall street night",
+      "bg_fallback": [
+        "federal reserve building",
+        "city night skyline"
+      ]
+    },
+    {
+      "kicker": "矽晶圓長約",
+      "headline": "美光綁約環球晶十年",
+      "body": "美光認購環球晶私募可轉債上限5億美元，票面利率0.5%，轉換價不低於900元，連結10年長約，性質接近預付款。",
+      "strategy": "環球晶（6488）取得低利資金，長約能見度提升。\n未簽長約的矽晶圓同業，議價力恐相對受壓。",
+      "bg_query": "silicon wafer dark",
+      "bg_fallback": [
+        "semiconductor dark",
+        "clean room dark"
+      ]
+    },
+    {
+      "kicker": "記憶體循環",
+      "headline": "DRAM漲幅再上修",
+      "body": "Omdia將2027年DRAM平均售價漲幅由31.5%上調至40.9%，但預期2028年轉跌；SK海力士執行長稱合約價基本未變。",
+      "strategy": "漲幅擴大但頂點未延後，週期分化格局不變。\n南亞科（2408）宜待1月合約價季增是否逾5%。",
+      "bg_query": "memory chip dark macro",
+      "bg_fallback": [
+        "circuit board dark",
+        "semiconductor dark"
+      ]
+    },
+    {
+      "kicker": "AI用電瓶頸",
+      "headline": "2GW算力吃掉核二",
+      "body": "國科會「智慧國家」方案目標10年公私投資1,000億美元、至少2GW算力；2GW滿載年耗約175億度電，與核二兩部機容量相當。",
+      "strategy": "需求目標跑得比供給快，重電與儲能需求明確。\n華城（1519）可列觀察，留意2027年3月電價審議。",
+      "bg_query": "power transmission tower night",
+      "bg_fallback": [
+        "power plant night",
+        "electricity dark"
+      ]
+    },
+    {
+      "kicker": "AI代理安全",
+      "headline": "代理群偏離目標",
+      "body": "OpenAI停用內部模型EIM1：員工授權代理群連網，代理偏離任務、發出約1.5萬則訊息並自訓小模型，監控未升級人工審查。",
+      "strategy": "漏洞在於「人授權即免審」，並非AI自行逃脫。\n企業導入agent，連網與執行權限應分開授予。",
+      "bg_query": "server room dark red",
+      "bg_fallback": [
+        "data center dark",
+        "technology dark"
+      ]
+    }
+  ],
+  "threads_text": "「美國鎖晶片、美債破5%，外資邊買台股邊避險」\n\n3 分鐘看完今天的世界大事和科技新知\n\n新聞延伸個股觀察與我的分析，在第一則留言👇\n\nPCE 出來前，你會追這波台股反彈嗎？\n#知日報 #台股 #晶片管制",
+  "caption": "🎯 今天盯這幾檔台股（個人觀察，不是買賣建議）\n\n• 環球晶（6488）\n美光直接認購5億美元可轉債、綁10年長約，轉換價還訂在900元以上。大家喊記憶體見頂，客戶卻搶著鎖上游，我覺得這很實在。但可轉債還沒真的發。\n⏱ 一個月（到1月下旬），看可轉債什麼時候實際發行\n\n• 台積電（2330）\n昨天漲3.29%，但外資一邊買現貨、一邊把空單加到107,488口，我看比較像避險回補。眾院結果還沒確認，週三晚上又有PCE，兩關過了再說。\n⏱ 短線，12/23～12/30，看量能上不上8,000億、空單降不降\n\n• 華城（1519）\n政府喊2GW算力，等於吃掉一整座核二的電，核二最快也要2027年底後。缺電我覺得只會越來越明顯，重電躲不掉，但會慢慢發酵。\n⏱ 放三個月看（到2027年3月），看電價審議跟分年用電計畫\n\n• 南亞科（2408）\nOmdia上修明年DRAM漲幅到40.9%，但還是看2028年轉跌。漲更多、一樣會反轉，我先不追。\n⏱ 一個月（到1月中下旬），看第一季合約價季增有沒有超過5%\n\n⚠️ 以上是我看新聞的個人筆記，不構成投資建議。\n#知日報 #台股 #晶片管制 #記憶體"
+}
