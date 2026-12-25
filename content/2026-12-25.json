@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-25",
+  "source_subject": "📊 每日簡報｜2026年12月25日（週五）",
+  "publish": true,
+  "cards": [
+    {
+      "kicker": "晶片管制立法",
+      "headline": "川普：不會否決",
+      "body": "川普12/24對NBC表示會簽署晶片法案、不會否決，截至發信尚未簽；成為法律當天AI晶片許可即生效，設備銷售與維修規則在150天後。",
+      "strategy": "否決情境大致排除，焦點轉向簽署後的時程表。\n中國兩週內是否正式公告稀土反制，是設備股關鍵。",
+      "bg_query": "white house night",
+      "bg_fallback": ["computer chip dark", "capitol building night"]
+    },
+    {
+      "kicker": "美中貿易休兵",
+      "headline": "美中休兵延至7月",
+      "body": "中國商務部12/24確認，吉隆坡聯合安排延長至2027/7/10，原含美方暫停24%對等關稅；但美方高官稱，此次延長不涵蓋出口管制。",
+      "strategy": "關稅風險往後推，晶片與稀土風險並未解除。\n1/10前雙方正式公告的細節，比延長本身更重要。",
+      "bg_query": "cargo port night containers",
+      "bg_fallback": ["shipping containers dark", "harbor night"]
+    },
+    {
+      "kicker": "台股籌碼",
+      "headline": "台股站回三萬八",
+      "body": "台股12/24漲768.89點收38,040點，外資買超252.99億元；但外資期貨淨空單增至99,484口，成交量縮19%，櫃買指數僅漲約0.1%。",
+      "strategy": "屬止跌而非翻多，權值股回來、中小型股沒跟上。\n空單降到9萬口以下且量能回升，反彈才較可信。",
+      "bg_query": "stock market screen dark",
+      "bg_fallback": ["taipei night skyline", "finance chart dark"]
+    },
+    {
+      "kicker": "中東能源風險",
+      "headline": "攻擊碰到替代航線",
+      "body": "胡塞稱擊中沙國延布等煉油廠，沙方稱已攔截、損害未獲證實；延布是沙國不經荷莫茲的主要出口路線，布蘭特僅漲0.2%至90.80美元。",
+      "strategy": "市場尚未定價延布受損，尾端風險正在變大。\n若有減載證據，亞洲煉油與石化業成本將先承壓。",
+      "bg_query": "oil refinery night",
+      "bg_fallback": ["oil tanker night sea", "desert industrial night"]
+    },
+    {
+      "kicker": "日本貨幣政策",
+      "headline": "AI成日銀升息變數",
+      "body": "日銀總裁植田稱AI是決定升息時機的重要因素之一，記憶體、銅價大漲與日圓走貶推高企業間價格；市場預期最快3月再升息。",
+      "strategy": "AI需求推高物價，回頭墊高全球資金成本。\n1月記憶體合約價若轉跌，日銀升息理由將少一項。",
+      "bg_query": "tokyo night skyline",
+      "bg_fallback": ["japan city night", "bank building dark"]
+    },
+    {
+      "kicker": "美股動能",
+      "headline": "美股站上200日線",
+      "body": "S&P 500收7,430.92點，VIX降至14.83、為9/22以來最低收盤；但費半跌0.9%，10年期殖利率仍在5.03%，且量能偏低。",
+      "strategy": "大盤漲、晶片跌，美中緩和不再等於買科技股。\n12/28能否續守7,379點，是站穩與否的第二天考驗。",
+      "bg_query": "wall street night",
+      "bg_fallback": ["new york stock exchange night", "finance chart dark"]
+    },
+    {
+      "kicker": "先進封裝檢測",
+      "headline": "TSV免切片檢測",
+      "body": "台科大與台大以深紫外光檢測矽穿孔，不必切片、每次量測不到1秒，最小可量0.35微米孔徑，已技轉致茂；數據為團隊自述。",
+      "strategy": "HBM堆疊愈高，檢測愈可能成為封裝卡點。\n致茂（2360）後續是否送客戶驗證，是商轉指標。",
+      "bg_query": "semiconductor wafer dark",
+      "bg_fallback": ["microchip macro dark", "laboratory night"]
+    }
+  ],
+  "threads_text": "「關稅歸關稅，晶片歸晶片」\n\n3 分鐘看完今天的世界大事和科技新知\n\n新聞延伸個股觀察與我的分析，在第一則留言👇\n\n美中休兵延長了，你覺得科技股就能鬆口氣嗎？\n#知日報 #台股 #晶片管制",
+  "caption": "🎯 今天盯這幾檔台股（個人觀察，不是買賣建議）\n\n• 台積電（2330）\n漲2.66%收2,120元，外資也回來買。但外資期貨空單反而加到快10萬口，量還縮了19%，我覺得這比較像止跌，還不到翻多。\n⏱ 短線，12/28～12/31，看空單能不能降到9萬口以下\n\n• 創意（3443）\n前天跌停、昨天彈6.88%收6,445元，有點恐慌殺過頭的味道。不過一天反彈證明不了什麼，我要看數字。\n⏱ 兩週左右（12/28～1/9），看12月營收有沒有掉\n\n• 智邦（2345）\n昨天也彈了6.35%，但聯邦公報上它的英文名還被列成華運的別名，沒更正。這個沒解決前，我不想追。\n⏱ 一週左右（12/28～1/5），看名單有沒有更正\n\n• 致茂（2360）\n台科大跟台大的TSV免切片檢測技轉給它，HBM疊愈高愈需要。但數據是團隊自己講的，離進產線還很遠。\n⏱ 放一個月看，下次法說有沒有提到送客戶驗證\n\n⚠️ 以上是我看新聞的個人筆記，不構成投資建議。\n#知日報 #台股 #晶片管制 #美中休兵"
+}
