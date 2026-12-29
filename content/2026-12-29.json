@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-29",
+  "source_subject": "📊 每日簡報｜2026年12月29日（週二）",
+  "publish": true,
+  "cards": [
+    {
+      "kicker": "晶片出口管制",
+      "headline": "晶片法案確定上路",
+      "body": "川普稱法案「誤導」但不簽也不擋，預計美國時間1/1自動生效；最高階晶片一律不發許可，盟國有150天跟上設備管制。",
+      "strategy": "法案落地後，焦點轉向約3/2出爐的遠端算力規則。\n伺服器組裝廠如廣達（2382）出貨查核成本恐上升。",
+      "bg_query": "semiconductor wafer dark",
+      "bg_fallback": ["microchip", "capitol building night"]
+    },
+    {
+      "kicker": "美古衝突",
+      "headline": "美軍空襲古巴",
+      "body": "美軍F-35空襲哈瓦那港，川普稱摧毀軍事設施與海軍船廠，古巴宣布與美斷交；油價僅跳約1美元即回落。",
+      "strategy": "古巴非主要產油國，屬情緒事件而非供給衝擊。\n一週內若無第二波攻擊，可視為一次性事件。",
+      "bg_query": "havana harbor night",
+      "bg_fallback": ["fighter jet night", "caribbean sea dark"]
+    },
+    {
+      "kicker": "AI資金壓力",
+      "headline": "AI缺付錢的人",
+      "body": "據多家媒體轉述FT，OpenAI第四季營收落後內部目標、一季燒掉135億美元；Oracle五年期違約保險突破420基點創紀錄。",
+      "strategy": "市場開始挑借款人，靠單一客戶合約舉債者最脆弱。\nOpenAI募資1月底未完成，AI伺服器鏈恐承壓。",
+      "bg_query": "data center server room dark",
+      "bg_fallback": ["server racks", "city skyline night"]
+    },
+    {
+      "kicker": "美國利率",
+      "headline": "美債標售遇冷",
+      "body": "2年期美債得標利率4.864%，為2024年5月以來最高，投標倍數降至2.47；5年期連14次高於市場，1月升息機率約85%。",
+      "strategy": "資金成本續升，高負債科技股與長債壓力較大。\n留意12/30凌晨7年期標售，再弱即為第三次警訊。",
+      "bg_query": "wall street night lights",
+      "bg_fallback": ["federal reserve", "stock market screen"]
+    },
+    {
+      "kicker": "台股盤勢",
+      "headline": "台股失守三萬八",
+      "body": "加權指數收37,870點、盤中最低37,208，成交5,283.6億為今年次低；外資僅買超14.7億，735家下跌、260家上漲。",
+      "strategy": "台積電（2330）平盤掩蓋多數個股弱勢，偏弱但未破底。\n跌破37,208宜降持股，帶量站回38,000再轉積極。",
+      "bg_query": "taipei city night skyline",
+      "bg_fallback": ["stock chart red", "taipei 101 night"]
+    },
+    {
+      "kicker": "記憶體市況",
+      "headline": "長鑫移出黑名單",
+      "body": "五角大廈遵循法院裁決，將長鑫存儲移出軍事企業名單，美光盤前跌4.2%；下游PC與模組廠也開始轉賣DRAM庫存。",
+      "strategy": "商務部出口管制未變，影響在名聲與融資而非產能。\n南亞科（2408）短線易受情緒波動，關鍵看1月合約價。",
+      "bg_query": "memory chip macro dark",
+      "bg_fallback": ["circuit board dark", "semiconductor"]
+    },
+    {
+      "kicker": "台灣景氣",
+      "headline": "景氣連12紅燈",
+      "body": "11月景氣綜合分數39分，連12個紅燈創紀錄；但M1B年增率由7%降至4.8%，主因資金淨匯出，領先指標連兩月下滑。",
+      "strategy": "訂單仍強、資金先轉弱，與台股量縮方向一致。\n券商與內需零售較受壓，AI出口鏈相對有撐。",
+      "bg_query": "taiwan port containers night",
+      "bg_fallback": ["shipping containers", "city lights night"]
+    }
+  ],
+  "threads_text": "「錢變貴也變挑了，AI和台股都在被篩選」\n\n3 分鐘看完今天的世界大事和科技新知\n\n新聞延伸個股觀察與我的分析，在第一則留言👇\n\n借錢成本一直漲，你會先避開哪一類股票？\n#知日報 #台股 #國際新聞",
+  "caption": "🎯 今天盯這幾檔台股（個人觀察，不是買賣建議）\n\n• 世芯-KY（3661）\n昨天ASIC跌最兇，世芯跌7.64%。可是新法案的查核成本主要落在伺服器組裝廠，我覺得市場可能罰錯人，也可能知道我們不知道的事，先不接刀。\n⏱ 短線，12/29～12/31封關，看能不能止跌、不再破低\n\n• 廣達（2382）\n出貨到東南亞也要查最終母公司是不是中國，我看這筆麻煩會落在組裝廠，出貨收款都會變慢。經濟部說影響有限，我想先看數字。\n⏱ 一週多（到1/10），看12月營收有沒有月減、有沒有提到出貨審查\n\n• 南亞科（2408）\n長鑫被移出名單，美光盤前跌4.2%，下游又開始轉賣DRAM。出口管制其實沒變，開盤情緒我覺得大於實質。\n⏱ 放一個月看（到1月底），1月合約價落在3～8%下緣或持平就偏空\n\n• 台積電（2330）\n平盤2,120元撐住指數，但全市場735家跌。我只把它當大盤溫度計。\n⏱ 短線到封關，加權跌破37,208就代表低接失敗\n\n⚠️ 以上是我看新聞的個人筆記，不構成投資建議。\n#知日報 #台股 #晶片法案 #美債"
+}
