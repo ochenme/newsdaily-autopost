@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-31",
+  "source_subject": "📊 每日簡報｜2026年12月31日（週四）",
+  "publish": true,
+  "cards": [
+    {
+      "kicker": "Fed升息路徑",
+      "headline": "Fed紀錄偏鷹",
+      "body": "Fed會議紀錄顯示「幾乎所有」官員認為還可能再升息，兩三位認為升兩碼也有道理；S&P 500收7,331.17點，美股連三跌。",
+      "strategy": "高本益比科技股與舉債擴張業者壓力較大。\n1/8非農、1/13 CPI若雙雙轉弱，緊縮看法才需修正。",
+      "bg_query": "federal reserve building night",
+      "bg_fallback": [
+        "wall street night lights",
+        "dollar bills dark"
+      ]
+    },
+    {
+      "kicker": "AI晶片競局",
+      "headline": "TPU產量追平輝達",
+      "body": "路透引述知情人士，Google預期2027年TPU產量與輝達大致相當；瑞銀估TPU封裝約900萬顆、輝達約880萬顆，追平的是顆數而非金額。",
+      "strategy": "聯發科（2454）為直接關係人，但手機晶片同時承壓。\n12月營收若明顯低於投顧估的850億元，需打折看待。",
+      "bg_query": "ai chip server dark",
+      "bg_fallback": [
+        "data center dark",
+        "microchip"
+      ]
+    },
+    {
+      "kicker": "台股盤勢",
+      "headline": "站回39,000點",
+      "body": "加權收39,075.91點、漲301點，成交4,584億為今年第二低；外資賣超164.4億，台指期淨空單增至104,552口。",
+      "strategy": "台積電（2330）貢獻約280點、櫃買走跌，漲勢過度集中。\n1/4開市後一週，觀察外資現貨與空單是否同步回頭。",
+      "bg_query": "taipei city night skyline",
+      "bg_fallback": [
+        "stock chart screen",
+        "taipei 101 night"
+      ]
+    },
+    {
+      "kicker": "AI資安",
+      "headline": "Gemini程式碼遭竊",
+      "body": "Google向證管會申報，兩款Gemini 4程式碼在聖誕節遭駭客複製，稱無客戶或訓練資料遭存取證據，但未說明模型權重是否外洩。",
+      "strategy": "身分與權限管理需求浮現，台美資安股同步走強。\n資安股多檔漲停後列處置，宜以12月營收驗證題材。",
+      "bg_query": "hacker keyboard dark",
+      "bg_fallback": [
+        "cyber security",
+        "computer code dark"
+      ]
+    },
+    {
+      "kicker": "算力租金",
+      "headline": "B200租金再漲10%",
+      "body": "AWS輝達B200預約價1/7起每小時由14.208美元調至15.629美元，較2025年5月的8.14美元累計上漲約92%。",
+      "strategy": "算力仍供不應求，問題在資金成本而非需求消失。\n若B200現貨折扣重新擴大，才是需求轉弱的訊號。",
+      "bg_query": "data center servers dark",
+      "bg_fallback": [
+        "server room",
+        "gpu dark"
+      ]
+    },
+    {
+      "kicker": "國際油價",
+      "headline": "美油庫存大增",
+      "body": "美國原油庫存一週增加496萬桶，為8月以來最大增幅；布蘭特2月合約結算87.03美元，WTI跌3.3%至76.36美元。",
+      "strategy": "油價走低，華航（2610）等航空股燃料成本壓力減輕。\n胡塞點名沙國紅海港口，3月布蘭特重回90即風險升溫。",
+      "bg_query": "oil tanker night sea",
+      "bg_fallback": [
+        "oil refinery night",
+        "red sea ship"
+      ]
+    },
+    {
+      "kicker": "兩岸晶片",
+      "headline": "中國醞釀反制",
+      "body": "彭博報導，中國評論人士建議盤點台積電使用的中國原料作為施力點，未見北京採納；國台辦稱美國管制勢必衝擊台灣供應鏈。",
+      "strategy": "目前僅止於口頭，關鍵原料出口審查為主要風險。\n1/2法案生效後，觀察商務部公告是否點名台廠。",
+      "bg_query": "semiconductor wafer dark",
+      "bg_fallback": [
+        "microchip",
+        "factory night"
+      ]
+    }
+  ],
+  "threads_text": "「AI需求還在，但錢和信任都變貴了」\n\n3 分鐘看完今天的世界大事和科技新知\n\n新聞延伸個股觀察與我的分析，在第一則留言👇\n\n美股三連跌，封關日你會抱股跨年嗎？\n#知日報 #台股 #國際新聞",
+  "caption": "🎯 今天盯這幾檔台股（個人觀察，不是買賣建議）\n\n• 聯發科（2454）\n路透說Google明年TPU產量可能追平輝達，聯發科是最直接的關係人。但追平的是顆數不是金額，手機晶片又被記憶體漲價壓著，我覺得是一上一下。\n⏱ 一週多（1/4～1/10），看12月營收能不能接近投顧估的850億\n\n• 台積電（2330）\n昨天大盤漲301點，台積電就貢獻約280點，櫃買還是跌的。外資賣超164億、空單又加，我看是它硬撐，不是資金回來。\n⏱ 一週（1/4～1/8），看外資現貨跟期貨空單有沒有一起回頭\n\n• 華航（2610）\n美國原油庫存暴增，布蘭特2月合約結算87美元，航空燃油成本直接受惠。不過胡塞在點名紅海港口，這低點我不放心。\n⏱ 兩週左右（到1/14），看3月布蘭特能不能連三天結算在85以下\n\n• 南亞科（2408）\nSK海力士又砸約70億美元買ASML設備，交機排到2028年。手機DRAM首季還在漲，但我擔心兩年後大家產能一起開出來。\n⏱ 放一個月看（到1月底），看SK海力士財報有沒有下修資本支出\n\n⚠️ 以上是我看新聞的個人筆記，不構成投資建議。\n#知日報 #台股 #AI晶片 #Fed"
+}
